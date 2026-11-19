@@ -1,0 +1,16 @@
+[package]
+name = "vortex-sandbox-wasm"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+description = "Fuel-limited isolated sandbox runner for untrusted/multimodal I/O mutations"
+
+[features]
+default = []
+# Optional full Wasmtime/Cranelift backend (kept off by default to stay within 8 GB RAM / tight disk)
+wasmtime-runtime = ["dep:wasmtime"]
+
+[dependencies]
+thiserror.workspace = true
+vortex-core = { path = "../vortex-core" }
+wasmtime = { version = "27", optional = true }

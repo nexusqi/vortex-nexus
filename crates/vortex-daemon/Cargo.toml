@@ -1,0 +1,28 @@
+[package]
+name = "vortex-daemon"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+description = "Always-on Tokio metabolic daemon with RCU hot-swap and background neuro-crystallization"
+
+[dependencies]
+blake3.workspace = true
+rayon.workspace = true
+serde.workspace = true
+serde_json.workspace = true
+thiserror.workspace = true
+tokio = { version = "1.43", features = ["rt-multi-thread", "macros", "sync", "time"] }
+vortex-core = { path = "../vortex-core" }
+vortex-foundry = { path = "../vortex-foundry" }
+vortex-gate = { path = "../vortex-gate" }
+vortex-organ-vision = { path = "../vortex-organ-vision" }
+vortex-sandbox-wasm = { path = "../vortex-sandbox-wasm" }
+vortex-silicon-sim = { path = "../vortex-silicon-sim" }
+vortex-surgeon = { path = "../vortex-surgeon" }
+
+[dev-dependencies]
+safetensors = "0.4"
+
+[[bench]]
+name = "resonance_bench"
+harness = false

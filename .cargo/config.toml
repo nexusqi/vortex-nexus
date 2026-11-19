@@ -1,0 +1,3 @@
+[build]
+# Cap parallel rustc jobs to keep peak RAM well within 8 GB on Apple M3
+jobs = 4

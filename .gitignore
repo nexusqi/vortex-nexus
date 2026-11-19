@@ -1,0 +1,22 @@
+/target/
+**/*.rs.bk
+.DS_Store
+*.swp
+*.swo
+.env
+.env.*
+!.env.example
+.vortex/
+*.vortex
+!docs/**/*.vortex
+.idea/
+.vscode/
+.cargo-cache/
+**/vortex_epochs/
+**/heal_mentor/
+# Large donor model weights (keep JSON configs tracked)
+donors/**/*.safetensors
+donors/**/*.bin
+donors/**/*.gguf
+donors/**/*.pt
+donors/**/*.pth

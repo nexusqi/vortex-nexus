@@ -1,0 +1,13 @@
+[package]
+name = "vortex-gate"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+description = "Compiler-anchored morphogenesis mentor, Distilled Contradiction Hypergraph, parity/roofline checks, and 10-stage filtration gate"
+
+[dependencies]
+blake3.workspace = true
+serde.workspace = true
+serde_json.workspace = true
+thiserror.workspace = true
+vortex-core = { path = "../vortex-core" }

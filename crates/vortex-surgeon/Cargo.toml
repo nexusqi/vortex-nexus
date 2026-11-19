@@ -1,0 +1,12 @@
+[package]
+name = "vortex-surgeon"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+description = "Non-destructive crystal surgery: EpitaxialAppend, LaserAnnealPatch, TopologicalExcise"
+
+[dependencies]
+blake3.workspace = true
+serde.workspace = true
+thiserror.workspace = true
+vortex-core = { path = "../vortex-core" }

@@ -1,0 +1,12 @@
+[package]
+name = "vortex-organ-vision"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+description = "Autonomous vision patch organ: Block-64 2D-FWHT patch encoder + sandbox-isolated image I/O"
+
+[dependencies]
+thiserror.workspace = true
+vortex-core = { path = "../vortex-core" }
+vortex-foundry = { path = "../vortex-foundry" }
+vortex-sandbox-wasm = { path = "../vortex-sandbox-wasm" }

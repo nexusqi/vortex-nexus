@@ -1,0 +1,19 @@
+[package]
+name = "vortex-core"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+description = "Dual-rail balanced ternary bitplanes, TDOT.ZSKIP kernels, CoW epoch arena, and BLAKE3 lineage Merkle-DAG"
+
+[dependencies]
+blake3.workspace = true
+crossbeam-epoch.workspace = true
+libloading.workspace = true
+memmap2.workspace = true
+serde.workspace = true
+serde_json.workspace = true
+thiserror.workspace = true
+
+[[bench]]
+name = "kernel_battle"
+harness = false

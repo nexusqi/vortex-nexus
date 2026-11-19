@@ -1,0 +1,23 @@
+[package]
+name = "vortex-foundry"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+description = "Metabolic foundry: .safetensors teacher loader, JEV FWHT alignment, STE progressive ternary distillation, fractal compression"
+
+[features]
+default = []
+# Optional heavy teacher backend (kept off by default to stay within 8 GB RAM / tight disk)
+candle-teacher = ["dep:candle-core"]
+
+[dependencies]
+blake3.workspace = true
+memmap2.workspace = true
+rayon.workspace = true
+safetensors = "0.4"
+serde.workspace = true
+serde_json.workspace = true
+thiserror.workspace = true
+vortex-core = { path = "../vortex-core" }
+vortex-surgeon = { path = "../vortex-surgeon" }
+candle-core = { version = "0.8", optional = true }
